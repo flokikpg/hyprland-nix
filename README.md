@@ -1,2 +1,2 @@
 # hyprland-nix
-Hyprland lua with 
+Hyprland lua with NixOS
